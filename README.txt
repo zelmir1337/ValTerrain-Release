@@ -1,111 +1,29 @@
-======================================================================
-                             VALTERRAIN 1.0
-======================================================================
+VALTERRAIN 1.2.1 — WINDOWS 64 BITS
 
-ValTerrain est un logiciel permettant de générer automatiquement des
-heightmaps destinées à Neverwinter Nights 2 Enhanced Edition à partir
-de données réelles d'altitude.
+Préparation et export de terrains pour Neverwinter Nights 2 Enhanced Edition
+et Unreal Engine Landscape.
 
-Le logiciel prend officiellement en charge :
+POUR COMMENCER
+1. Télécharger le dépôt en ZIP et extraire tout son contenu.
+2. Ouvrir ValTerrain puis lancer ValTerrain.exe.
+3. Garder le dossier _internal à côté de l’exécutable. Aucun Python à installer.
+4. Choisir NWN2 ou Unreal Engine dans Paramètres → Destination du terrain.
+5. Ouvrir COMMENCER_ICI.html pour les guides hors connexion.
 
-    • les images classiques (PNG, JPG, BMP)
-    • les GeoTIFF d'altitude
-    • les mosaïques SwissTopo swissALTI3D
+CONTENU
+ValTerrain/ : application compilée et bibliothèques.
+Guides/ : tutoriels NWN2 et Unreal, dont Unreal pas à pas.
+Plugin-NWN2-Toolset64/ : plugin d’import existant NWN2 Toolset 64 bits.
+NOTES_VERSION.md : nouveautés, vérifications et limites.
+MANIFESTE.json : empreintes SHA-256 de la distribution originale.
+LISEZ_MOI.txt : instructions de la distribution originale.
 
-ValTerrain génère directement une heightmap compatible avec NWN2
-et peut être utilisé avec le plugin fourni pour importer le relief
-dans le Toolset.
-
-======================================================================
-CONTENU DE L'ARCHIVE
-======================================================================
-
-ValTerrain/
-    Application principale
-
-Plugin Toolset NWN2/
-    Plugin d'import pour le Toolset NWN2
-
-Documentation/
-    Guides d'installation et d'utilisation
-
-======================================================================
-PREMIER DÉMARRAGE
-======================================================================
-
-1. Ouvrir le dossier :
-
-       ValTerrain
-
-2. Lancer :
-
-       ValTerrain.exe
-
-3. Charger une image ou un dossier GeoTIFF.
-
-4. Créer une zone NWN2.
-
-5. Exporter la heightmap.
-
-6. Importer le PNG obtenu dans le Toolset à l'aide du plugin.
-
-======================================================================
-FONCTIONNALITÉS PRINCIPALES
-======================================================================
-
-✔ Lecture d'images classiques
-
-✔ Lecture des GeoTIFF SwissTopo
-
-✔ Assemblage automatique des tuiles
-
-✔ Visualisation cartographique
-
-✔ Création de zones NWN2
-
-✔ Sauvegarde et ouverture des projets (.vtp)
-
-✔ Analyse scientifique du terrain
-
-✔ Classification automatique du relief
-
-✔ Export optimisé pour Neverwinter Nights 2
-
-✔ Plugin d'import Toolset
-
-======================================================================
-CONFIGURATION REQUISE
-======================================================================
-
-Windows 10 ou Windows 11
-
-Architecture 64 bits
-
-Neverwinter Nights 2 Enhanced Edition
-(pour utiliser le plugin Toolset)
-
-======================================================================
-IMPORTANT
-======================================================================
-
-Le dossier ValTerrain doit rester complet.
-
-Ne pas déplacer uniquement ValTerrain.exe.
-
-Le plugin Toolset est fourni séparément et doit être copié dans
-le dossier de plugins du Toolset.
-
-======================================================================
 VERSION
-======================================================================
+Livraison 1.2.1 du 20 octobre 2026, reprise sans nouvelle compilation.
+Plugin NWN2 Release existant 1.0.0.0, non recompilé : conserver votre
+installation actuelle si elle fonctionne. Aucun plugin requis pour Unreal.
 
-ValTerrain 1.0
+Dalles SwissTopo/IGN à télécharger manuellement. Aucun projet personnel,
+aucune dalle et aucun cache utilisateur inclus.
 
-Première version officielle.
-
-Développé par :
-
-David Dupuis
-avec l'assistance de ChatGPT
-
-======================================================================
+Développé par David Dupuis, avec l’assistance de ChatGPT.

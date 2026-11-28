@@ -1,0 +1,19 @@
+﻿VALTERRAIN 1.2.1 — WINDOWS
+David Dupuis — 20 octobre 2026
+
+1. Extraire tout le dossier ZIP dans un dossier de votre choix.
+2. Ouvrir ValTerrain puis lancer ValTerrain.exe. Garder _internal à côté.
+   Aucun Python à installer pour utiliser cet exécutable Windows.
+3. Paramètres → Destination du terrain : NWN2 ou Unreal Engine.
+4. Télécharger manuellement les dalles MNT SwissTopo/IGN, puis les importer.
+   Le fond cartographique sert au repérage ; il ne fournit pas le relief.
+5. Maj + glisser : sélection avec dimensions visibles en direct. Entrée sur la carte : créer la zone.
+6. Aide → Tutoriel complet ouvre le guide du profil actif, hors connexion.
+
+GUIDES : ouvrir COMMENCER_ICI.html ou le dossier Guides.
+Unreal : commencer par UNREAL_PAS_A_PAS.html ; suivre la fiche jointe à VOTRE export.
+Lissage Unreal facultatif : 0 par défaut conserve le relief sans cette retouche.
+NWN2 : le plugin Toolset 64 bits existant est fourni dans Plugin-NWN2-Toolset64.
+Aucun projet personnel, aucune dalle et aucun cache utilisateur dans cette distribution.
+
+Détails des changements et des vérifications : NOTES_VERSION.md.

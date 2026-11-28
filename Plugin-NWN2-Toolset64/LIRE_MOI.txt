@@ -1,0 +1,7 @@
+﻿ValTerrainPlugin — DLL Release existante, version 1.0.0.0.
+Cible : NWN2 Enhanced Edition, Toolset 64 bits, .NET Framework 4.7.2.
+Ce plugin reste indépendant de la version 1.2.1 du logiciel ; il n’a pas été modifié ni recompilé.
+Si votre plugin fonctionne déjà, conservez votre installation actuelle.
+Pour une première installation, utiliser le répertoire de plugins prévu par votre Toolset 64 bits ; le chemin dépend de l’installation du jeu. Le Toolset doit être fermé pendant la copie.
+Consulter Guides/TUTORIEL_VALTERRAIN_NWN2.html pour préparer et importer les PNG.
+Ne pas installer cette DLL dans Unreal : aucun plugin Unreal nécessaire.
